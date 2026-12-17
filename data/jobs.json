@@ -1,0 +1,9314 @@
+[
+  {
+    "id": "external/v3_B1_8301_fast",
+    "source": "f1",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8301,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C1_8301_fast",
+    "source": "f1",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8301,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D2_8300_fast",
+    "source": "f1",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8300,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D2_8301_fast",
+    "source": "f1",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8301,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C1_8302_fast",
+    "source": "f1",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8302,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A1_8301_fast",
+    "source": "f1",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8301,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A2_8301_fast",
+    "source": "f1",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8301,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B3_8302_fast",
+    "source": "f1",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8302,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A3_8300_fast",
+    "source": "f1",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8300,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C3_8301_fast",
+    "source": "f1",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8301,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B3_8301_fast",
+    "source": "f1",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8301,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C2_8300_fast",
+    "source": "f1",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8300,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D2_8302_fast",
+    "source": "f1",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8302,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C2_8301_fast",
+    "source": "f1",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8301,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D1_8301_fast",
+    "source": "f1",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8301,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A2_8300_fast",
+    "source": "f1",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8300,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A1_8300_fast",
+    "source": "f1",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8300,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A3_8301_fast",
+    "source": "f1",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8301,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B3_8300_fast",
+    "source": "f1",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8300,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C2_8302_fast",
+    "source": "f1",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8302,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D3_8302_fast",
+    "source": "f1",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8302,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B2_8302_fast",
+    "source": "f1",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8302,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B1_8300_fast",
+    "source": "f1",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8300,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A1_8302_fast",
+    "source": "f1",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8302,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C3_8300_fast",
+    "source": "f1",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8300,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C1_8300_fast",
+    "source": "f1",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8300,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B2_8300_fast",
+    "source": "f1",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8300,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D3_8301_fast",
+    "source": "f1",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8301,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_C3_8302_fast",
+    "source": "f1",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8302,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D3_8300_fast",
+    "source": "f1",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8300,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D1_8300_fast",
+    "source": "f1",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8300,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B1_8302_fast",
+    "source": "f1",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8302,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B2_8301_fast",
+    "source": "f1",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8301,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A3_8302_fast",
+    "source": "f1",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8302,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_D1_8302_fast",
+    "source": "f1",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8302,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_A2_8302_fast",
+    "source": "f1",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8302,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_02_9101_fast",
+    "source": "f1",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_04_9104_fast",
+    "source": "f1",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_03_9103_fast",
+    "source": "f1",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9103,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_01_9104_fast",
+    "source": "f1",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_03_9104_fast",
+    "source": "f1",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_03_9103_fast",
+    "source": "f1",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_03_9100_fast",
+    "source": "f1",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_04_9101_fast",
+    "source": "f1",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9101,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_01_9100_fast",
+    "source": "f1",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9100,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_02_9103_fast",
+    "source": "f1",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_03_9104_fast",
+    "source": "f1",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_04_9103_fast",
+    "source": "f1",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_04_9100_fast",
+    "source": "f1",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_04_9101_fast",
+    "source": "f1",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9101,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_01_9104_fast",
+    "source": "f1",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_02_9104_fast",
+    "source": "f1",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_04_9102_fast",
+    "source": "f1",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9102,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_01_9103_fast",
+    "source": "f1",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_03_9101_fast",
+    "source": "f1",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_04_9104_fast",
+    "source": "f1",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_02_9102_fast",
+    "source": "f1",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_04_9103_fast",
+    "source": "f1",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_02_9100_fast",
+    "source": "f1",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9100,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_03_9101_fast",
+    "source": "f1",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_01_9101_fast",
+    "source": "f1",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_04_9100_fast",
+    "source": "f1",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_03_9100_fast",
+    "source": "f1",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9100,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_01_9102_fast",
+    "source": "f1",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9102,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_01_9103_fast",
+    "source": "f1",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9103,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_03_9101_fast",
+    "source": "f1",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_04_9102_fast",
+    "source": "f1",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9102,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_04_9100_fast",
+    "source": "f1",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_01_9102_fast",
+    "source": "f1",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_03_9104_fast",
+    "source": "f1",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_02_9104_fast",
+    "source": "f1",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_01_9101_fast",
+    "source": "f1",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_02_9101_fast",
+    "source": "f1",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_01_9100_fast",
+    "source": "f1",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_03_9102_fast",
+    "source": "f1",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_02_9100_fast",
+    "source": "f1",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9100,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_04_9101_fast",
+    "source": "f1",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9101,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_03_9102_fast",
+    "source": "f1",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_02_9101_fast",
+    "source": "f1",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_01_9103_fast",
+    "source": "f1",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9103,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_01_9104_fast",
+    "source": "f1",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_01_9102_fast",
+    "source": "f1",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9102,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_04_9103_fast",
+    "source": "f1",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9103,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_04_9102_fast",
+    "source": "f1",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_02_9102_fast",
+    "source": "f1",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9102,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_04_9104_fast",
+    "source": "f1",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_02_9103_fast",
+    "source": "f1",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9103,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_02_9100_fast",
+    "source": "f1",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9100,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_01_9100_fast",
+    "source": "f1",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9100,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_medium_02_9103_fast",
+    "source": "f1",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_03_9100_fast",
+    "source": "f1",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_02_9102_fast",
+    "source": "f1",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9102,
+    "core": 2,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_02_9104_fast",
+    "source": "f1",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_03_9103_fast",
+    "source": "f1",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_low_01_9101_fast",
+    "source": "f1",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9101,
+    "core": 8,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/dem_variable_03_9102_fast",
+    "source": "f1",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 300,
+    "config": {
+      "stop_first": true
+    }
+  },
+  {
+    "id": "external/v3_B1_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_B1",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C1_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_C1",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D2_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_D2",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D2_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_D2",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C1_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_C1",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A1_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_A1",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A2_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_A2",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_B3_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_B3",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A3_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_A3",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C3_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_C3",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_B3_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_B3",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C2_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_C2",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D2_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_D2",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C2_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_C2",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D1_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_D1",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A2_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_A2",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A1_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_A1",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A3_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_A3",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_B3_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_B3",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C2_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_C2",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D3_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_D3",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_B2_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_B2",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_B1_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_B1",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A1_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_A1",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C3_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_C3",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C1_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_C1",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_B2_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_B2",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D3_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_D3",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_C3_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_C3",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D3_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_D3",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D1_HAMP_PRM_8300",
+    "source": "hamp",
+    "scene": "v3_D1",
+    "method": "HAMP_PRM",
+    "seed": 8300,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_B1_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_B1",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_B2_HAMP_PRM_8301",
+    "source": "hamp",
+    "scene": "v3_B2",
+    "method": "HAMP_PRM",
+    "seed": 8301,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A3_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_A3",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_D1_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_D1",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/v3_A2_HAMP_PRM_8302",
+    "source": "hamp",
+    "scene": "v3_A2",
+    "method": "HAMP_PRM",
+    "seed": 8302,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_02_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_variable_02",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_04_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_low_04",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_03_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_low_03",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_01_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_low_01",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_03_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_medium_03",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_03_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_medium_03",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_03_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_low_03",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_04_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_medium_04",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_01_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_variable_01",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_02_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_variable_02",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_03_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_low_03",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_04_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_low_04",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_04_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_variable_04",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_04_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_low_04",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_01_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_variable_01",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_02_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_variable_02",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_04_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_medium_04",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_01_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_low_01",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_03_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_variable_03",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_04_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_variable_04",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_02_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_medium_02",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_04_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_medium_04",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_02_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_low_02",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_03_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_low_03",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_01_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_medium_01",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_04_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_medium_04",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_03_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_medium_03",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_01_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_medium_01",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_01_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_variable_01",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_03_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_medium_03",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_04_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_low_04",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_04_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_low_04",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_01_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_low_01",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_03_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_variable_03",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_02_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_medium_02",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_01_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_variable_01",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_02_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_low_02",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_01_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_low_01",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_03_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_medium_03",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_02_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_medium_02",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_04_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_variable_04",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_03_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_low_03",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_02_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_medium_02",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_01_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_medium_01",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_01_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_medium_01",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_01_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_variable_01",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_04_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_variable_04",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_04_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_variable_04",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_02_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_low_02",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_04_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_medium_04",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_02_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_low_02",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_02_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_variable_02",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_01_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_medium_01",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_medium_02_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_medium_02",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_03_HAMP_PRM_9100",
+    "source": "hamp",
+    "scene": "dem_variable_03",
+    "method": "HAMP_PRM",
+    "seed": 9100,
+    "core": 0,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_02_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_variable_02",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 2,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_02_HAMP_PRM_9104",
+    "source": "hamp",
+    "scene": "dem_low_02",
+    "method": "HAMP_PRM",
+    "seed": 9104,
+    "core": 4,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_03_HAMP_PRM_9103",
+    "source": "hamp",
+    "scene": "dem_variable_03",
+    "method": "HAMP_PRM",
+    "seed": 9103,
+    "core": 6,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_low_01_HAMP_PRM_9101",
+    "source": "hamp",
+    "scene": "dem_low_01",
+    "method": "HAMP_PRM",
+    "seed": 9101,
+    "core": 8,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "external/dem_variable_03_HAMP_PRM_9102",
+    "source": "hamp",
+    "scene": "dem_variable_03",
+    "method": "HAMP_PRM",
+    "seed": 9102,
+    "core": 10,
+    "budget": 300.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8103",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8103",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8103",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8103",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8103",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8104",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8104",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8104",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8104",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8104",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8100",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8100",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8100",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8100",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8100",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8101",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8101",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8101",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8101",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8101",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8107",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8107",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8107",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8107",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8107",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8102",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8102",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8102",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8102",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8102",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8105",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8105",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8105",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8105",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8105",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8102",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8102",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8102",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8102",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8102",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8107",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8107",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8107",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8107",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8107",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8100",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8100",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8100",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8100",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8100",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8103",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8103",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8103",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8103",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8103",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8108",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8108",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8108",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8108",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8108",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8103",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8103",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8103",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8103",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8103",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8107",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8107",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8107",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8107",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8107",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8102",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8102",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8102",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8102",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8102",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8105",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8105",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8105",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8105",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8105",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8109",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8109",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8109",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8109",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8109",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8104",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8104",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8104",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8104",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8104",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8104",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8104",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8104",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8104",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8104",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8106",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8106",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8106",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8106",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8106",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8104",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8104",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8104",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8104",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8104",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8102",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8102",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8102",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8102",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8102",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8106",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8106",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8106",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8106",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8106",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8107",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8107",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8107",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8107",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8107",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8104",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8104",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8104",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8104",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8104",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8104",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8104",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8104",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8104",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8104",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8106",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8106",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8106",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8106",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8106",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8109",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8109",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8109",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8109",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8109",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8103",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8103",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8103",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8103",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8103",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8107",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8107",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8107",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8107",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8107",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8108",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8108",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8108",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8108",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8108",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8108",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8108",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8108",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8108",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8108",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8106",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8106",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8106",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8106",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8106",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8101",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8101",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8101",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8101",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8101",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8103",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8103",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8103",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8103",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8103",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8104",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8104",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8104",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8104",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8104",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8103",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8103",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8103",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8103",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8103",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8109",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8109",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8109",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8109",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8109",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8109",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8109",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8109",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8109",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8109",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8102",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8102",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8102",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8102",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8102",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8101",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8101",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8101",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8101",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8101",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8107",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8107",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8107",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8107",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8107",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8107,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8106",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8106",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8106",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8106",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8106",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8108",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8108",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8108",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8108",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8108",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8106",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8106",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8106",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8106",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8106",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8106,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8100",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8100",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8100",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8100",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8100",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8103",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8103",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8103",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8103",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8103",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8106",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8106",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8106",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8106",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8106",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8108",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8108",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8108",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8108",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8108",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8108,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8103",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8103",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8103",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8103",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8103",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8101",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8101",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8101",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8101",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8101",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8109",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8109",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8109",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8109",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8109",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8109,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8100",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8100",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8100",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8100",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8100",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8100",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8100",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8100",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8100",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8100",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8100,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8100",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8100",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8100",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8100",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8100",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8103",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8103",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8103",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8103",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8103",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8108",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8108",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8108",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8108",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8108",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8107",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8107",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8107",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8107",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8107",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8107,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8107",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8107",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8107",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8107",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8107",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8105",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8105",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8105",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8105",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8105",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8101",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8101",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8101",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8101",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8101",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8108",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8108",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8108",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8108",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8108",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8108,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8102",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8102",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8102",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8102",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8102",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8104",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8104",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8104",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8104",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8104",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8104,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8109",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8109",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8109",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8109",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8109",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8100",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8100",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8100",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8100",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8100",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8108",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8108",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8108",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8108",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8108",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8108,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8100",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8100",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8100",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8100",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8100",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8100",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8100",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8100",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8100",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8100",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8101",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8101",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8101",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8101",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8101",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8109",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8109",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8109",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8109",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8109",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8109,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8105",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8105",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8105",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8105",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8105",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8107",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8107",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8107",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8107",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8107",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8107,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8102",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8102",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8102",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8102",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8102",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8108",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8108",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8108",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8108",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8108",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8108,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8106",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8106",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8106",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8106",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8106",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8106,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8106",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8106",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8106",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8106",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8106",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8106,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8101",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8101",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8101",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8101",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8101",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8105",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8105",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8105",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8105",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8105",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8105,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8104",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8104",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8104",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8104",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8104",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8105",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8105",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8105",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8105",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8105",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8101",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8101",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8101",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8101",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8101",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8106",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8106",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8106",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8106",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8106",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8106,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8100",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8100",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8100",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8100",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8100",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8103",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8103",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8103",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8103",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8103",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8108",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8108",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8108",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8108",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8108",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8101",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8101",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8101",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8101",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8101",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8105",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8105",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8105",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8105",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8105",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8105,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8101",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8101",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8101",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8101",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8101",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8105",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8105",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8105",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8105",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8105",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8101",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8101",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8101",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8101",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8101",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8101,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8102",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8102",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8102",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8102",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8102",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8109",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8109",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8109",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8109",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8109",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8101",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8101",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8101",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8101",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8101",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8101,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8106",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8106",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8106",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8106",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8106",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8106,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F1_8109",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F1",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_F0_8109",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "F0",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A0_8109",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A0",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_S_8109",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "S",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D1_A1_8109",
+    "source": "controlled",
+    "scene": "v3_D1",
+    "method": "A1",
+    "seed": 8109,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8108",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8108",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8108",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8108",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8108",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8108,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8105",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8105",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8105",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8105",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8105",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8105,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8108",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8108",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8108",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8108",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8108",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8108,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8104",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8104",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8104",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8104",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8104",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8104,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A0_8102",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A0",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F0_8102",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F0",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_F1_8102",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "F1",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_S_8102",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "S",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A2_A1_8102",
+    "source": "controlled",
+    "scene": "v3_A2",
+    "method": "A1",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8104",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8104",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8104",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8104",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8104",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8103",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8103",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8103",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8103",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8103",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8103,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8102",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8102",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8102",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8102",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8102",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F1_8105",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F1",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_F0_8105",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "F0",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A1_8105",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A1",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_S_8105",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "S",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B3_A0_8105",
+    "source": "controlled",
+    "scene": "v3_B3",
+    "method": "A0",
+    "seed": 8105,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_S_8106",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "S",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A1_8106",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A1",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_A0_8106",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "A0",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F1_8106",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F1",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A1_F0_8106",
+    "source": "controlled",
+    "scene": "v3_A1",
+    "method": "F0",
+    "seed": 8106,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8105",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8105",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8105",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8105",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8105",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8105,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F0_8109",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F0",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_S_8109",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "S",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A1_8109",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A1",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_F1_8109",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "F1",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B2_A0_8109",
+    "source": "controlled",
+    "scene": "v3_B2",
+    "method": "A0",
+    "seed": 8109,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8107",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8107",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8107",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8107",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8107",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8107,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8100",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8100",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8100",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8100",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8100",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_S_8100",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "S",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F1_8100",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F1",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_F0_8100",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "F0",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A1_8100",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A1",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D2_A0_8100",
+    "source": "controlled",
+    "scene": "v3_D2",
+    "method": "A0",
+    "seed": 8100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F0_8109",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F0",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_S_8109",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "S",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A0_8109",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A0",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_F1_8109",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "F1",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_D3_A1_8109",
+    "source": "controlled",
+    "scene": "v3_D3",
+    "method": "A1",
+    "seed": 8109,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8104",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8104",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8104",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8104",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8104",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F0_8109",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F0",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_S_8109",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "S",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A0_8109",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A0",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_A1_8109",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "A1",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_A3_F1_8109",
+    "source": "controlled",
+    "scene": "v3_A3",
+    "method": "F1",
+    "seed": 8109,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8107",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8107",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8107",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8107",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8107",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8107,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8105",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8105",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8105",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8105",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8105",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8105,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_S_8102",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "S",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F0_8102",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F0",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_F1_8102",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "F1",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A1_8102",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A1",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_B1_A0_8102",
+    "source": "controlled",
+    "scene": "v3_B1",
+    "method": "A0",
+    "seed": 8102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_S_8107",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "S",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F1_8107",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F1",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A1_8107",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A1",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_F0_8107",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "F0",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C2_A0_8107",
+    "source": "controlled",
+    "scene": "v3_C2",
+    "method": "A0",
+    "seed": 8107,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F1_8102",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F1",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_S_8102",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "S",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A0_8102",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A0",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_F0_8102",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "F0",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C1_A1_8102",
+    "source": "controlled",
+    "scene": "v3_C1",
+    "method": "A1",
+    "seed": 8102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F1_8103",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F1",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A1_8103",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A1",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_F0_8103",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "F0",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_S_8103",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "S",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "controlled/v3_C3_A0_8103",
+    "source": "controlled",
+    "scene": "v3_C3",
+    "method": "A0",
+    "seed": 8103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_F1_9101",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_A1_9101",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "A1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_F1_9104",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_A1_9104",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "A1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_F1_9103",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_A1_9103",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "A1",
+    "seed": 9103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_A1_9104",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "A1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_F1_9104",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_A1_9104",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "A1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_F1_9104",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_F1_9103",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_A1_9103",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "A1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_A1_9100",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "A1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_F1_9100",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_A1_9101",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "A1",
+    "seed": 9101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_F1_9101",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_A1_9100",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "A1",
+    "seed": 9100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_F1_9100",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_F1_9103",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_A1_9103",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "A1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_A1_9104",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "A1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_F1_9104",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_A1_9103",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "A1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_F1_9103",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_F1_9100",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_A1_9100",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "A1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_A1_9101",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "A1",
+    "seed": 9101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_F1_9101",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9101,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_A1_9104",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "A1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_F1_9104",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_A1_9104",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "A1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_F1_9104",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_F1_9102",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_A1_9102",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "A1",
+    "seed": 9102,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_A1_9103",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "A1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_F1_9103",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_F1_9101",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_A1_9101",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "A1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_F1_9104",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_A1_9104",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "A1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_F1_9102",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_A1_9102",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "A1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_F1_9103",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_A1_9103",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "A1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_F1_9100",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_A1_9100",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "A1",
+    "seed": 9100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_A1_9101",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "A1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_F1_9101",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_A1_9101",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "A1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_F1_9101",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_A1_9100",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "A1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_F1_9100",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_F1_9100",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_A1_9100",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "A1",
+    "seed": 9100,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_A1_9102",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "A1",
+    "seed": 9102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_F1_9102",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_A1_9103",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "A1",
+    "seed": 9103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_F1_9103",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_F1_9101",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_A1_9101",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "A1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_F1_9102",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_A1_9102",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "A1",
+    "seed": 9102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_F1_9100",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "F1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_02_A1_9100",
+    "source": "lunar",
+    "scene": "dem_low_02",
+    "method": "A1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_A1_9102",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "A1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_F1_9102",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_A1_9104",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "A1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_F1_9104",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9104,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_A1_9104",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "A1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_F1_9104",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9104,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_F1_9101",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_A1_9101",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "A1",
+    "seed": 9101,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_A1_9101",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "A1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_F1_9101",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_F1_9100",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_A1_9100",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "A1",
+    "seed": 9100,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_A1_9102",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "A1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_03_F1_9102",
+    "source": "lunar",
+    "scene": "dem_low_03",
+    "method": "F1",
+    "seed": 9102,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_F1_9100",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_A1_9100",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "A1",
+    "seed": 9100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_F1_9101",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_A1_9101",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "A1",
+    "seed": 9101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_F1_9102",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "F1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_01_A1_9102",
+    "source": "lunar",
+    "scene": "dem_variable_01",
+    "method": "A1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_F1_9101",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_A1_9101",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "A1",
+    "seed": 9101,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_A1_9103",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "A1",
+    "seed": 9103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_F1_9103",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9103,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_A1_9104",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "A1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_F1_9104",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_F1_9102",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "F1",
+    "seed": 9102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_03_A1_9102",
+    "source": "lunar",
+    "scene": "dem_variable_03",
+    "method": "A1",
+    "seed": 9102,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_A1_9103",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "A1",
+    "seed": 9103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_F1_9103",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9103,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_F1_9102",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "F1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_04_A1_9102",
+    "source": "lunar",
+    "scene": "dem_variable_04",
+    "method": "A1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_F1_9102",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_A1_9102",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "A1",
+    "seed": 9102,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_A1_9104",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "A1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_03_F1_9104",
+    "source": "lunar",
+    "scene": "dem_medium_03",
+    "method": "F1",
+    "seed": 9104,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_F1_9103",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_A1_9103",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "A1",
+    "seed": 9103,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_F1_9100",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_A1_9100",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "A1",
+    "seed": 9100,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_A1_9100",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "A1",
+    "seed": 9100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_02_F1_9100",
+    "source": "lunar",
+    "scene": "dem_medium_02",
+    "method": "F1",
+    "seed": 9100,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_A1_9103",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "A1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_variable_02_F1_9103",
+    "source": "lunar",
+    "scene": "dem_variable_02",
+    "method": "F1",
+    "seed": 9103,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_F1_9100",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_A1_9100",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "A1",
+    "seed": 9100,
+    "core": 0,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_F1_9102",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "F1",
+    "seed": 9102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_04_A1_9102",
+    "source": "lunar",
+    "scene": "dem_low_04",
+    "method": "A1",
+    "seed": 9102,
+    "core": 2,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_A1_9104",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "A1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_01_F1_9104",
+    "source": "lunar",
+    "scene": "dem_medium_01",
+    "method": "F1",
+    "seed": 9104,
+    "core": 4,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_A1_9103",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "A1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_F1_9103",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9103,
+    "core": 6,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_A1_9101",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "A1",
+    "seed": 9101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_low_01_F1_9101",
+    "source": "lunar",
+    "scene": "dem_low_01",
+    "method": "F1",
+    "seed": 9101,
+    "core": 8,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_F1_9102",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "F1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  },
+  {
+    "id": "lunar/dem_medium_04_A1_9102",
+    "source": "lunar",
+    "scene": "dem_medium_04",
+    "method": "A1",
+    "seed": 9102,
+    "core": 10,
+    "budget": 20.0,
+    "config": {}
+  }
+]

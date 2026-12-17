@@ -1,0 +1,44 @@
+diff --git a/src/ompl/geometric/planners/rrt/src/RRTstar.cpp b/src/ompl/geometric/planners/rrt/src/RRTstar.cpp
+index 7552391..9e789cb 100644
+--- a/src/ompl/geometric/planners/rrt/src/RRTstar.cpp
++++ b/src/ompl/geometric/planners/rrt/src/RRTstar.cpp
+@@ -178,7 +178,7 @@ ompl::base::PlannerStatus ompl::geometric::RRTstar::solve(const base::PlannerTer
+         {
+             auto *motion = new Motion(si_);
+             si_->copyState(motion->state, st);
+-            motion->cost = opt_->identityCost();
++            motion->cost = opt_->initialCost(motion->state); // Task adapter: validated navigation prefix cost
+             nn_->add(motion);
+             startMotions_.push_back(motion);
+         }
+@@ -425,7 +425,7 @@ ompl::base::PlannerStatus ompl::geometric::RRTstar::solve(const base::PlannerTer
+                     if (opt_->isCostBetterThan(nbhNewCost, nbh[i]->cost))
+                     {
+                         bool motionValid;
+-                        if (valid[i] == 0)
++                        if (valid[i] == 0 || !si_->getStateSpace()->hasSymmetricInterpolate())
+                         {
+                             motionValid =
+                                 (!useKNearest_ || si_->distance(nbh[i]->state, motion->state) < maxDistance_) &&
+@@ -514,10 +514,10 @@ ompl::base::PlannerStatus ompl::geometric::RRTstar::solve(const base::PlannerTer
+                     {
+                         std::vector<const base::State *> spath;
+                         Motion *intermediate_solution =
+-                            bestGoalMotion_->parent;  // Do not include goal state to simplify code.
++                            bestGoalMotion_;  // Task adapter: full trajectory including goal and root
+ 
+-                        // Push back until we find the start, but not the start itself
+-                        while (intermediate_solution->parent != nullptr)
++                        // Full chain for budgeted final validation and trajectory logging
++                        while (intermediate_solution != nullptr)
+                         {
+                             spath.push_back(intermediate_solution->state);
+                             intermediate_solution = intermediate_solution->parent;
+@@ -619,6 +619,7 @@ void ompl::geometric::RRTstar::getNeighbors(Motion *motion, std::vector<Motion *
+ 
+ void ompl::geometric::RRTstar::removeFromParent(Motion *m)
+ {
++    if (!m->parent) return; // Nonzero-cost roots may gain a cheaper parent.
+     for (auto it = m->parent->children.begin(); it != m->parent->children.end(); ++it)
+     {
+         if (*it == m)

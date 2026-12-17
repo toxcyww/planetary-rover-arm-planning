@@ -1,0 +1,180 @@
+{
+  "created_utc": "2026-11-11T09:40:26.576914+00:00",
+  "product_page": "https://pgda.gsfc.nasa.gov/products/78",
+  "site": "Site01 / Connecting ridge",
+  "selection": "Central 8 km square of official Site01 tile, fixed before height inspection; no planner results used.",
+  "source_window_pixels": {
+    "column_offset": 800,
+    "row_offset": 800,
+    "width": 1600,
+    "height": 1600
+  },
+  "resampling": "none; native 5 m grid values and original vertical values retained",
+  "reference_frame": "MOON_ME / DE421, per official documentation",
+  "citation": "Barker et al. (2021), Planetary and Space Science 203, 105119, doi:10.1016/j.pss.2020.105119",
+  "files": {
+    "dem": {
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Site01_final_adj_5mpp_surf.tif",
+      "source_shape": [
+        3200,
+        3200
+      ],
+      "source_transform": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_tags": {
+        "NC_GLOBAL#Conventions": "COARDS, CF-1.5",
+        "NC_GLOBAL#GMT_version": "5.4.5 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd -bi3 -I5 -R-1.90000000000e+04/-3.00000000000e+03/-2.00000000000e+04/-4.00000000000e+03 -Gtest.grd -r",
+        "NC_GLOBAL#node_offset": "1",
+        "x#actual_range": "{-19000,-3000}",
+        "x#long_name": "x",
+        "y#actual_range": "{-20000,-4000}",
+        "y#long_name": "y",
+        "z#actual_range": "{-523.1834106445312,1959.496215820312}",
+        "z#long_name": "z",
+        "z#_FillValue": "nan",
+        "AREA_OR_POINT": "Area"
+      },
+      "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"unnamed ellipse\",DATUM[\"unknown\",SPHEROID[\"unnamed\",1737400,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Polar_Stereographic\"],PARAMETER[\"latitude_of_origin\",-90],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",NORTH],AXIS[\"Northing\",NORTH]]",
+      "transform": [
+        5.0,
+        0.0,
+        -15000.0,
+        0.0,
+        -5.0,
+        -8000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_dtype": "float32",
+      "source_nodata": "NaN",
+      "source_scales": [
+        1.0
+      ],
+      "source_offsets": [
+        0.0
+      ],
+      "bounds": [
+        -15000.0,
+        -16000.0,
+        -7000.0,
+        -8000.0
+      ],
+      "pixel_size": [
+        5.0,
+        5.0
+      ],
+      "shape": [
+        1600,
+        1600
+      ],
+      "filename": "Site01_center8km_5m_dem.tif",
+      "bytes": 4983394,
+      "sha256": "d672b18bcbe40283a423d6f84aaafaffa58f5583aad620b37d5841894b25791a",
+      "finite_fraction": 1.0,
+      "minimum": 902.0056762695312,
+      "maximum": 1959.4962158203125,
+      "download_seconds": 0.35899999999674037,
+      "native_values_roundtrip_equal": true
+    },
+    "counts": {
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site01/Site01_final_adj_5mpp_ldec.tif",
+      "source_shape": [
+        3200,
+        3200
+      ],
+      "source_transform": [
+        5.0,
+        0.0,
+        -19000.0,
+        0.0,
+        -5.0,
+        -4000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_tags": {
+        "NC_GLOBAL#Conventions": "COARDS, CF-1.5",
+        "NC_GLOBAL#GMT_version": "5.4.5 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd -bi3 -I5 -R-1.90000000000e+04/-3.00000000000e+03/-2.00000000000e+04/-4.00000000000e+03 -Gtest.grd -r",
+        "NC_GLOBAL#node_offset": "1",
+        "x#actual_range": "{-19000,-3000}",
+        "x#long_name": "x",
+        "y#actual_range": "{-20000,-4000}",
+        "y#long_name": "y",
+        "z#actual_range": "{0,5}",
+        "z#long_name": "z",
+        "z#_FillValue": "nan",
+        "AREA_OR_POINT": "Area"
+      },
+      "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"unnamed ellipse\",DATUM[\"unknown\",SPHEROID[\"unnamed\",1737400,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Polar_Stereographic\"],PARAMETER[\"latitude_of_origin\",-90],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",NORTH],AXIS[\"Northing\",NORTH]]",
+      "transform": [
+        5.0,
+        0.0,
+        -15000.0,
+        0.0,
+        -5.0,
+        -8000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_dtype": "float32",
+      "source_nodata": "NaN",
+      "source_scales": [
+        1.0
+      ],
+      "source_offsets": [
+        0.0
+      ],
+      "bounds": [
+        -15000.0,
+        -16000.0,
+        -7000.0,
+        -8000.0
+      ],
+      "pixel_size": [
+        5.0,
+        5.0
+      ],
+      "shape": [
+        1600,
+        1600
+      ],
+      "filename": "Site01_center8km_5m_counts.tif",
+      "bytes": 651060,
+      "sha256": "0351f2b1a8ef53c76230425b0b759e793ed2a86f392fbd94e765d1404c64585b",
+      "finite_fraction": 1.0,
+      "minimum": 0.0,
+      "maximum": 5.0,
+      "download_seconds": 0.34399999999732245,
+      "native_values_roundtrip_equal": true,
+      "positive_fraction": 0.108403125,
+      "zero_fraction": 0.891596875
+    }
+  },
+  "alignment_verified": true,
+  "source_files_downloaded_and_verified": [
+    {
+      "filename": "Site01_final_adj_5mpp_ldec.tif",
+      "bytes": 40980744,
+      "sha256": "16d6ed21020ad48fa71d94e7437492acf5bf04118f52bcd292f57f22ead4cd23"
+    },
+    {
+      "filename": "Site01_final_adj_5mpp_surf.tif",
+      "bytes": 40980810,
+      "sha256": "3ba7b97cb00a2bcf21189c3aeb535f65afc21207154ab9f0d43c5bdc1f7e747e"
+    }
+  ]
+}

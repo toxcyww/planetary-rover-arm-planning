@@ -1,0 +1,4 @@
+-r requirements.txt
+scipy==1.15.3
+python-fcl==0.7.0.10
+pytest>=7,<9

@@ -1,0 +1,24 @@
+{
+  "created_client_date": "2026-11-11",
+  "source": "NASA PGDA product 78 Site01_center8km_5m (not product 81 87S)",
+  "source_sha256_verified_before_selection": true,
+  "seed": 202611113,
+  "candidate_grid_m": 100,
+  "context_size_m": 200,
+  "activity_bounds_m": [-20,20,-20,20],
+  "min_center_separation_m": 1000,
+  "exclude_development_radius_m": 1000,
+  "class_order": ["low","medium","variable"],
+  "classes": {
+    "low": "context slope median <=4 deg AND p90<=8 deg",
+    "medium": "4<context slope median<=8 deg AND slope std<3 deg",
+    "variable": "not low or medium; slope median<=10 deg AND slope std>=3 deg AND planar residual RMS>=0.5 m"
+  },
+  "required_per_class": 4,
+  "max_distance_search_restarts": 200,
+  "initial_geometry_check": "World.valid(q0); original model/terrain/obstacle constraints only, no IK and no planner call",
+  "task": "independent uniform theta per candidate, start=-5*d, target=5*d, identical synthetic boxes from spec_for; no terrain-dependent task rotation",
+  "rejection": "NoData/nonfinite, unmatched category, source/window bounds, development separation, pair separation, invalid initial geometry only",
+  "no_result_screening": true,
+  "success_not_a_selection_condition": true
+}
